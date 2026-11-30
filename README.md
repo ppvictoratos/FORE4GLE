@@ -16,6 +16,16 @@ The course is 18 holes, each with a par. Sink the ball, click, and you're on the
 
 **Hole 1:** Start in the arch pocket. The right channel has three sloped basins: the two grey ones are traps — no penalty, but you'll have to putt hard enough to climb back out. The blue one holds the cup. Carry enough speed to escape the traps, but not so much you fly past the hole.
 
+## Screenshots
+
+| Hole 1 · The Arch | Hole 3 · Atlas' Pillar |
+|---|---|
+| ![Hole 1](docs/screenshots/hole-01.png) | ![Hole 3](docs/screenshots/hole-03.png) |
+
+| Hole 11 · Cross of Hermes | Hole 18 · Olympus |
+|---|---|
+| ![Hole 11](docs/screenshots/hole-11.png) | ![Hole 18](docs/screenshots/hole-18.png) |
+
 ## Run locally
 
 ```bash
